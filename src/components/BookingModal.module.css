@@ -1,0 +1,30 @@
+.overlay { position: fixed; inset: 0; background: rgba(26,18,8,0.85); z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.modal { background: var(--cream); border-radius: var(--radius-lg); max-width: 660px; width: 100%; max-height: 90vh; overflow-y: auto; border: 1px solid var(--border); animation: fadeIn 0.25s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: scale(1); } }
+.header { padding: 1.75rem 2rem 1rem; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: flex-start; }
+.header h2 { font-size: 1.7rem; color: var(--deep); }
+.header p { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.2rem; }
+.close { background: none; border: none; font-size: 1.4rem; color: var(--text-muted); padding: 0; line-height: 1; transition: color 0.2s; }
+.close:hover { color: var(--text); }
+.body { padding: 2rem; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; }
+.full { grid-column: 1 / -1; }
+.field label { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); }
+.field input, .field textarea { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 0.65rem 0.9rem; font-family: 'Jost', sans-serif; font-size: 0.88rem; color: var(--text); outline: none; transition: border-color 0.2s; }
+.field input:focus, .field textarea:focus { border-color: var(--gold); }
+.field textarea { min-height: 76px; resize: vertical; }
+.summary { background: var(--deep2); border-radius: var(--radius); padding: 1.1rem 1.25rem; margin-top: 1.5rem; }
+.sumRow { display: flex; justify-content: space-between; font-size: 0.83rem; color: rgba(255,255,255,0.65); padding: 0.3rem 0; }
+.sumTotal { border-top: 1px solid rgba(201,168,76,0.3); margin-top: 0.4rem; padding-top: 0.65rem; color: var(--gold-light) !important; font-weight: 500; font-size: 0.95rem !important; }
+.footer { padding: 1rem 2rem 2rem; display: flex; gap: 0.75rem; justify-content: flex-end; }
+.btnCancel { background: none; border: 1px solid var(--border); color: var(--text); padding: 0.7rem 1.5rem; border-radius: var(--radius); font-size: 0.82rem; transition: all 0.2s; }
+.btnCancel:hover { border-color: var(--text-muted); }
+.btnConfirm { background: var(--gold); color: var(--deep); border: none; padding: 0.7rem 1.75rem; border-radius: var(--radius); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; transition: all 0.2s; }
+.btnConfirm:hover { background: var(--deep); color: var(--gold-light); }
+.confirmation { text-align: center; padding: 2rem; background: linear-gradient(135deg, var(--deep), var(--brown)); border-radius: var(--radius-lg); color: #fff; }
+.confIcon { font-size: 3rem; margin-bottom: 1rem; }
+.confirmation h3 { font-size: 1.7rem; color: var(--gold-light); margin-bottom: 0.5rem; }
+.confirmation p { font-size: 0.88rem; color: rgba(255,255,255,0.7); }
+.confId { display: inline-block; background: rgba(201,168,76,0.2); border: 1px solid rgba(201,168,76,0.4); border-radius: var(--radius); padding: 0.4rem 1rem; font-family: monospace; font-size: 0.88rem; color: var(--gold-light); margin-top: 1rem; letter-spacing: 0.1em; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+:root {
+  --gold: #C9A84C;
+  --gold-light: #F0D98A;
+  --gold-dark: #8B6914;
+  --cream: #FAF7F2;
+  --cream-dark: #F0EAE0;
+  --deep: #1A1208;
+  --deep2: #2D2010;
+  --brown: #5C3D1E;
+  --text: #2D2010;
+  --text-muted: #7A6040;
+  --border: rgba(201,168,76,0.25);
+  --shadow: 0 8px 40px rgba(26,18,8,0.12);
+  --radius: 4px;
+  --radius-lg: 8px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+h1,h2,h3,h4 { font-family: 'Cormorant Garamond', serif; font-weight: 400; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: 'Jost', sans-serif; }
+
+/* ==============================
+   PAGE TRANSITIONS
+   ============================== */
+@keyframes pageFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* Hero text stagger */
+.hero-eyebrow  { animation: fadeInDown 0.6s 0.1s cubic-bezier(0.22,1,0.36,1) both; }
+.hero-title    { animation: fadeInUp  0.7s 0.2s cubic-bezier(0.22,1,0.36,1) both; }
+.hero-subtitle { animation: fadeInUp  0.7s 0.3s cubic-bezier(0.22,1,0.36,1) both; }
+.hero-actions  { animation: fadeInUp  0.7s 0.4s cubic-bezier(0.22,1,0.36,1) both; }
+.hero-stats    { animation: fadeInUp  0.7s 0.5s cubic-bezier(0.22,1,0.36,1) both; }
+.hero-visual   { animation: scaleIn   0.8s 0.25s cubic-bezier(0.22,1,0.36,1) both; }
+
+/* Card stagger */
+.hall-card-anim { animation: fadeInUp 0.5s cubic-bezier(0.22,1,0.36,1) both; }
+.hall-card-anim:nth-child(1) { animation-delay: 0.05s; }
+.hall-card-anim:nth-child(2) { animation-delay: 0.12s; }
+.hall-card-anim:nth-child(3) { animation-delay: 0.19s; }
+.hall-card-anim:nth-child(4) { animation-delay: 0.26s; }
+.hall-card-anim:nth-child(5) { animation-delay: 0.33s; }
+.hall-card-anim:nth-child(6) { animation-delay: 0.40s; }
+.hall-card-anim:nth-child(7) { animation-delay: 0.47s; }
+.hall-card-anim:nth-child(8) { animation-delay: 0.54s; }
+
+/* Detail page sections */
+.detail-hero-anim  { animation: fadeIn    0.6s 0.05s ease both; }
+.detail-badge-anim { animation: fadeInDown 0.5s 0.2s  cubic-bezier(0.22,1,0.36,1) both; }
+.detail-title-anim { animation: fadeInUp  0.6s 0.3s  cubic-bezier(0.22,1,0.36,1) both; }
+.detail-meta-anim  { animation: fadeInUp  0.6s 0.4s  cubic-bezier(0.22,1,0.36,1) both; }
+.detail-body-anim  { animation: fadeInUp  0.6s 0.15s cubic-bezier(0.22,1,0.36,1) both; }
+.sidebar-anim      { animation: fadeInUp  0.6s 0.25s cubic-bezier(0.22,1,0.36,1) both; }
+
+/* Tab content */
+.tab-anim { animation: fadeInUp 0.35s cubic-bezier(0.22,1,0.36,1) both; }
+
+/* Smooth all interactive elements */
+button, a, input, select {
+  transition: all 0.2s cubic-bezier(0.22,1,0.36,1);
+}
+
+/* Smooth navbar */
+nav {
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Smooth modal */
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95) translateY(10px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+.modal-anim {
+  animation: modalIn 0.3s cubic-bezier(0.22,1,0.36,1) both;
+}
+
+/* Smooth overlay */
+@keyframes overlayIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.overlay-anim {
+  animation: overlayIn 0.25s ease both;
+}
+
+/* Page exit (link click feedback) */
+a:active, button:active {
+  transform: scale(0.97);
+}

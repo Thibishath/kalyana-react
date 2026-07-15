@@ -1,0 +1,26 @@
+.wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.left {}
+.venueSelect { margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.venueSelect label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); }
+.venueSelect select { width: 100%; padding: 0.65rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); font-family: 'Jost', sans-serif; font-size: 0.88rem; background: #fff; color: var(--text); outline: none; }
+.venueSelect select:focus { border-color: var(--gold); }
+.calendar { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.calHeader { background: var(--deep); padding: 0.9rem 1.2rem; display: flex; justify-content: space-between; align-items: center; }
+.calMonth { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: #fff; }
+.calHeader button { background: none; border: none; color: var(--gold); font-size: 1.1rem; padding: 0.25rem 0.5rem; cursor: pointer; transition: color 0.2s; }
+.calHeader button:hover { color: var(--gold-light); }
+.calGrid { display: grid; grid-template-columns: repeat(7, 1fr); padding: 0.5rem; gap: 2px; }
+.dayHeader { text-align: center; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); padding: 0.6rem 0; }
+.day { text-align: center; padding: 0.55rem 0; font-size: 0.82rem; border-radius: var(--radius); cursor: pointer; transition: all 0.15s; }
+.available:hover { background: var(--cream-dark); }
+.booked { background: #F5E6E6; color: #C0392B; cursor: not-allowed; font-weight: 500; }
+.selected { background: var(--gold); color: var(--deep); font-weight: 600; }
+.legend { display: flex; gap: 1.25rem; padding: 0.7rem 1rem; border-top: 1px solid var(--border); font-size: 0.72rem; color: var(--text-muted); }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 0.3rem; }
+.right {}
+.infoCard { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; }
+.infoCard h3 { font-size: 1.3rem; color: var(--deep); margin-bottom: 0.75rem; }
+.infoCard p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.7; }
+.bookDateBtn { margin-top: 1.25rem; width: 100%; background: var(--deep); color: var(--gold-light); border: none; padding: 0.8rem; border-radius: var(--radius); font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; transition: all 0.2s; }
+.bookDateBtn:hover { background: var(--gold); color: var(--deep); }
+@media (max-width: 768px) { .wrap { grid-template-columns: 1fr; } }
